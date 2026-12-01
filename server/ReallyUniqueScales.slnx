@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="RuScales.Capture/RuScales.Capture.csproj" />
+  <Project Path="RuScales.Protocol/RuScales.Protocol.csproj" />
+  <Project Path="RuScales.Protocol.Tests/RuScales.Protocol.Tests.csproj" />
+</Solution>

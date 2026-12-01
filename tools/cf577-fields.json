@@ -1,0 +1,622 @@
+{
+ "A[10]": {
+  "div": 10,
+  "field": "bhProteinKgListMin",
+  "type": "Float"
+ },
+ "A[11]": {
+  "div": 10,
+  "field": "bhProteinKgListMax",
+  "type": "Float"
+ },
+ "A[12]": {
+  "div": 10,
+  "field": "bhMineralKg",
+  "type": "Float"
+ },
+ "A[13]": {
+  "div": 10,
+  "field": "bhMineralKgListMin",
+  "type": "Float"
+ },
+ "A[14]": {
+  "div": 10,
+  "field": "bhMineralKgListMax",
+  "type": "Float"
+ },
+ "A[15]": {
+  "div": 10,
+  "field": "bhBodyFatFreeMassKg",
+  "type": "Float"
+ },
+ "A[16]": {
+  "div": 10,
+  "field": "bhBodyFatFreeMassKg",
+  "type": "Float"
+ },
+ "A[17]": {
+  "div": 10,
+  "field": "bhBodyFatFreeMassKg",
+  "type": "Float"
+ },
+ "A[18]": {
+  "div": 10,
+  "field": "bhMuscleKg",
+  "type": "Float"
+ },
+ "A[19]": {
+  "div": 10,
+  "field": "bhMuscleKgListMin",
+  "type": "Float"
+ },
+ "A[1]": {
+  "div": 10,
+  "field": "bhWeightKgListMin",
+  "type": "Float"
+ },
+ "A[20]": {
+  "div": 10,
+  "field": "bhMuscleKgListMax",
+  "type": "Float"
+ },
+ "A[21]": {
+  "div": 10,
+  "field": "bhBoneKg",
+  "type": "Float"
+ },
+ "A[22]": {
+  "div": 10,
+  "field": "bhBoneKgListMin",
+  "type": "Float"
+ },
+ "A[23]": {
+  "div": 10,
+  "field": "bhBoneKgListMax",
+  "type": "Float"
+ },
+ "A[24]": {
+  "div": 10,
+  "field": "bhSkeletalMuscleKg",
+  "type": "Float"
+ },
+ "A[25]": {
+  "div": 10,
+  "field": "bhSkeletalMuscleKg",
+  "type": "Float"
+ },
+ "A[26]": {
+  "div": 10,
+  "field": "bhSkeletalMuscleKg",
+  "type": "Float"
+ },
+ "A[27]": {
+  "div": 10,
+  "field": "bhWaterICWKg",
+  "type": "Float"
+ },
+ "A[28]": {
+  "div": 10,
+  "field": "bhWaterICWKgListMin",
+  "type": "Float"
+ },
+ "A[29]": {
+  "div": 10,
+  "field": "bhWaterICWKgListMax",
+  "type": "Float"
+ },
+ "A[2]": {
+  "div": 10,
+  "field": "bhWeightKgListMax",
+  "type": "Float"
+ },
+ "A[30]": {
+  "div": 10,
+  "field": "bhWaterECWKg",
+  "type": "Float"
+ },
+ "A[31]": {
+  "div": 10,
+  "field": "bhWaterECWKgListMin",
+  "type": "Float"
+ },
+ "A[32]": {
+  "div": 10,
+  "field": "bhWaterECWKgListMax",
+  "type": "Float"
+ },
+ "A[33]": {
+  "div": 10,
+  "field": "bhCellMassKg",
+  "type": "Float"
+ },
+ "A[34]": {
+  "div": 10,
+  "field": "bhCellMassKgListMin",
+  "type": "Float"
+ },
+ "A[35]": {
+  "div": 10,
+  "field": "bhCellMassKgListMax",
+  "type": "Float"
+ },
+ "A[3]": {
+  "div": 10,
+  "field": "bhWaterKg",
+  "type": "Float"
+ },
+ "A[44]": {
+  "div": 10,
+  "field": "bhZ20KhzRightArmDeCode",
+  "type": "Float"
+ },
+ "A[46]": {
+  "div": 10,
+  "field": "bhZ20KhzLeftArmDeCode",
+  "type": "Float"
+ },
+ "A[48]": {
+  "div": 10,
+  "field": "bhZ20KhzTrunkDeCode",
+  "type": "Float"
+ },
+ "A[4]": {
+  "div": 10,
+  "field": "bhWaterKgListMin",
+  "type": "Float"
+ },
+ "A[50]": {
+  "div": 10,
+  "field": "bhZ20KhzRightLegDeCode",
+  "type": "Float"
+ },
+ "A[52]": {
+  "div": 10,
+  "field": "bhZ20KhzLeftLegDeCode",
+  "type": "Float"
+ },
+ "A[54]": {
+  "div": 10,
+  "field": "bhZ100KhzRightArmDeCode",
+  "type": "Float"
+ },
+ "A[56]": {
+  "div": 10,
+  "field": "bhZ100KhzLeftArmDeCode",
+  "type": "Float"
+ },
+ "A[58]": {
+  "div": 10,
+  "field": "bhZ100KhzTrunkDeCode",
+  "type": "Float"
+ },
+ "A[5]": {
+  "div": 10,
+  "field": "bhWaterKgListMax",
+  "type": "Float"
+ },
+ "A[60]": {
+  "div": 10,
+  "field": "bhZ100KhzRightLegDeCode",
+  "type": "Float"
+ },
+ "A[62]": {
+  "div": 10,
+  "field": "bhZ100KhzLeftLegDeCode",
+  "type": "Float"
+ },
+ "A[6]": {
+  "div": 10,
+  "field": "bhBodyFatKg",
+  "type": "Float"
+ },
+ "A[7]": {
+  "div": 10,
+  "field": "bhBodyFatKgListMin",
+  "type": "Float"
+ },
+ "A[8]": {
+  "div": 10,
+  "field": "bhBodyFatKgListMax",
+  "type": "Float"
+ },
+ "A[9]": {
+  "div": 10,
+  "field": "bhProteinKg",
+  "type": "Float"
+ },
+ "B[0]": {
+  "div": 10,
+  "field": "bhSmi",
+  "type": "Float"
+ },
+ "B[10]": {
+  "div": 10,
+  "field": "bhBMIListMax",
+  "type": "Float"
+ },
+ "B[11]": {
+  "div": 10,
+  "field": "bhBodyFatRate",
+  "type": "Float"
+ },
+ "B[12]": {
+  "div": 10,
+  "field": "bhBodyFatRateLevel",
+  "type": "Float"
+ },
+ "B[13]": {
+  "div": 10,
+  "field": "bhBodyFatRateLevel",
+  "type": "Float"
+ },
+ "B[14]": {
+  "div": 1,
+  "field": "bhBMR",
+  "type": "Int"
+ },
+ "B[15]": {
+  "div": 1,
+  "field": "bhBMRListMin",
+  "type": "Float"
+ },
+ "B[16]": {
+  "div": 1,
+  "field": "bhBMRListMax",
+  "type": "Float"
+ },
+ "B[17]": {
+  "div": 1,
+  "field": "bhDCI",
+  "type": "Int"
+ },
+ "B[18]": {
+  "div": 10,
+  "field": "bhIdealWeightKg",
+  "type": "Float"
+ },
+ "B[19]": {
+  "div": 10,
+  "field": "bhTargetWeight",
+  "type": "Float"
+ },
+ "B[1]": {
+  "div": 1,
+  "field": "bhSmiLevel",
+  "type": "Int"
+ },
+ "B[20]": {
+  "div": 10,
+  "field": "bhWeightKgCon",
+  "type": "Float"
+ },
+ "B[21]": {
+  "div": 10,
+  "field": "bhMuscleKgCon",
+  "type": "Float"
+ },
+ "B[22]": {
+  "div": 10,
+  "field": "bhBodyFatKgCon",
+  "type": "Float"
+ },
+ "B[23]": {
+  "div": 1,
+  "field": "bhWalking",
+  "type": "Int"
+ },
+ "B[24]": {
+  "div": 1,
+  "field": "bhGolf",
+  "type": "Int"
+ },
+ "B[25]": {
+  "div": 1,
+  "field": "bhGateBall",
+  "type": "Int"
+ },
+ "B[26]": {
+  "div": 1,
+  "field": "bhTennis",
+  "type": "Int"
+ },
+ "B[27]": {
+  "div": 1,
+  "field": "bhSquash",
+  "type": "Int"
+ },
+ "B[28]": {
+  "div": 1,
+  "field": "bhMountainClimbing",
+  "type": "Int"
+ },
+ "B[29]": {
+  "div": 1,
+  "field": "bhSwim",
+  "type": "Int"
+ },
+ "B[2]": {
+  "div": 100,
+  "field": "bhWHRListMin",
+  "type": "Float"
+ },
+ "B[30]": {
+  "div": 1,
+  "field": "bhBadminton",
+  "type": "Int"
+ },
+ "B[31]": {
+  "div": 1,
+  "field": "bhBodyType",
+  "type": "Int"
+ },
+ "B[32]": {
+  "div": 1,
+  "field": "bhBmiObesityLevel",
+  "type": "Int"
+ },
+ "B[33]": {
+  "div": 10,
+  "field": "bhWaterRate",
+  "type": "Float"
+ },
+ "B[34]": {
+  "div": 10,
+  "field": "bhWaterRateListMin",
+  "type": "Float"
+ },
+ "B[35]": {
+  "div": 10,
+  "field": "bhWaterRateListMax",
+  "type": "Float"
+ },
+ "B[36]": {
+  "div": 10,
+  "field": "bhProteinRate",
+  "type": "Float"
+ },
+ "B[37]": {
+  "div": 10,
+  "field": "bhProteinRateLevel",
+  "type": "Float"
+ },
+ "B[38]": {
+  "div": 10,
+  "field": "bhProteinRateLevel",
+  "type": "Float"
+ },
+ "B[39]": {
+  "div": 10,
+  "field": "bhMuscleRate",
+  "type": "Float"
+ },
+ "B[3]": {
+  "div": 1,
+  "field": "bhVFAL",
+  "type": "Int"
+ },
+ "B[40]": {
+  "div": 10,
+  "field": "bhMuscleRateListMin",
+  "type": "Float"
+ },
+ "B[41]": {
+  "div": 10,
+  "field": "bhMuscleRateListMax",
+  "type": "Float"
+ },
+ "B[42]": {
+  "div": 10,
+  "field": "bhMuscleRateListMax",
+  "type": "Float"
+ },
+ "B[43]": {
+  "div": 10,
+  "field": "bhMuscleRateListMax",
+  "type": "Float"
+ },
+ "B[44]": {
+  "div": 10,
+  "field": "bhMuscleRateListMax",
+  "type": "Float"
+ },
+ "B[45]": {
+  "div": 10,
+  "field": "bhBodyFatSubCutKg",
+  "type": "Float"
+ },
+ "B[46]": {
+  "div": 10,
+  "field": "bhBodyFatSubCutKg",
+  "type": "Float"
+ },
+ "B[47]": {
+  "div": 10,
+  "field": "bhBodyFatSubCutKg",
+  "type": "Float"
+ },
+ "B[48]": {
+  "div": 10,
+  "field": "bhBodyFatSubCutRate",
+  "type": "Float"
+ },
+ "B[49]": {
+  "div": 10,
+  "field": "bhBodyFatSubCutRate",
+  "type": "Float"
+ },
+ "B[4]": {
+  "div": 1,
+  "field": "bhVFALListMax",
+  "type": "Float"
+ },
+ "B[50]": {
+  "div": 10,
+  "field": "bhBodyFatSubCutRate",
+  "type": "Float"
+ },
+ "B[5]": {
+  "div": 1,
+  "field": "bhObesity",
+  "type": "Float"
+ },
+ "B[6]": {
+  "div": 1,
+  "field": "bhObesityListMin",
+  "type": "Float"
+ },
+ "B[7]": {
+  "div": 1,
+  "field": "bhObesityListMax",
+  "type": "Float"
+ },
+ "B[8]": {
+  "div": 10,
+  "field": "bhBMI",
+  "type": "Float"
+ },
+ "B[9]": {
+  "div": 10,
+  "field": "bhBMIListMin",
+  "type": "Float"
+ },
+ "C[10]": {
+  "div": 10,
+  "field": "bhMuscleKgRightArm",
+  "type": "Float"
+ },
+ "C[11]": {
+  "div": 10,
+  "field": "bhMuscleKgLeftArm",
+  "type": "Float"
+ },
+ "C[12]": {
+  "div": 10,
+  "field": "bhMuscleKgTrunk",
+  "type": "Float"
+ },
+ "C[13]": {
+  "div": 10,
+  "field": "bhMuscleKgRightLeg",
+  "type": "Float"
+ },
+ "C[14]": {
+  "div": 10,
+  "field": "bhMuscleKgLeftLeg",
+  "type": "Float"
+ },
+ "C[15]": {
+  "div": 10,
+  "field": "bhMuscleKgRightArm",
+  "type": "Float"
+ },
+ "C[16]": {
+  "div": 10,
+  "field": "bhMuscleRateLeftArm",
+  "type": "Float"
+ },
+ "C[17]": {
+  "div": 10,
+  "field": "bhMuscleRateTrunk",
+  "type": "Float"
+ },
+ "C[18]": {
+  "div": 10,
+  "field": "bhMuscleKgRightLeg",
+  "type": "Float"
+ },
+ "C[19]": {
+  "div": 10,
+  "field": "bhMuscleRateLeftLeg",
+  "type": "Float"
+ },
+ "C[1]": {
+  "div": 10,
+  "field": "bhBodyFatKgLeftArm",
+  "type": "Float"
+ },
+ "C[20]": {
+  "div": 1,
+  "field": "bhRightArmFatLevel",
+  "type": "Int"
+ },
+ "C[21]": {
+  "div": 1,
+  "field": "bhTrunkFatLevel",
+  "type": "Int"
+ },
+ "C[22]": {
+  "div": 1,
+  "field": "bhLeftLegFatLevel",
+  "type": "Int"
+ },
+ "C[23]": {
+  "div": 1,
+  "field": "bhMuscleRateLeftArm",
+  "type": "Int"
+ },
+ "C[24]": {
+  "div": 1,
+  "field": "bhMuscleKgRightLeg",
+  "type": "Int"
+ },
+ "C[25]": {
+  "div": 1,
+  "field": "bhBalanceArmsLevel",
+  "type": "Int"
+ },
+ "C[26]": {
+  "div": 1,
+  "field": "bhTrunkMuscleLevel",
+  "type": "Int"
+ },
+ "C[27]": {
+  "div": 1,
+  "field": "bhBalanceLegsLevel",
+  "type": "Int"
+ },
+ "C[28]": {
+  "div": 1,
+  "field": "bhBodyScore",
+  "type": "Int"
+ },
+ "C[2]": {
+  "div": 10,
+  "field": "bhBodyFatKgTrunk",
+  "type": "Float"
+ },
+ "C[3]": {
+  "div": 10,
+  "field": "bhBodyFatKgRightLeg",
+  "type": "Float"
+ },
+ "C[4]": {
+  "div": 10,
+  "field": "bhBodyFatKgLeftLeg",
+  "type": "Float"
+ },
+ "C[5]": {
+  "div": 10,
+  "field": "bhBodyFatKgRightArm",
+  "type": "Float"
+ },
+ "C[6]": {
+  "div": 10,
+  "field": "bhBodyFatKgLeftArm",
+  "type": "Float"
+ },
+ "C[7]": {
+  "div": 10,
+  "field": "bhBodyFatRateTrunk",
+  "type": "Float"
+ },
+ "C[8]": {
+  "div": 10,
+  "field": "bhBodyFatKgRightLeg",
+  "type": "Float"
+ },
+ "C[9]": {
+  "div": 10,
+  "field": "bhBodyFatKgLeftLeg",
+  "type": "Float"
+ }
+}

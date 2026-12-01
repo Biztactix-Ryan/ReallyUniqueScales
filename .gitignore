@@ -1,0 +1,32 @@
+# .NET
+bin/
+obj/
+*.user
+
+# Android / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+.idea/
+*.iml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Captures and vendor artefacts (never commit these)
+captures/
+*.jsonl
+*.pcap
+*.pcapng
+*.so
+*.apk
+*.xapk
+*.bin
+btsnoop*.log
+
+# Secrets
+.env
+appsettings.Local.json
